@@ -7,3 +7,8 @@ dist/
 .env.*
 !.env.example
 coverage/
+**/src/generated/
+*.tsbuildinfo
+.claude/
+.windsurf
+.agents

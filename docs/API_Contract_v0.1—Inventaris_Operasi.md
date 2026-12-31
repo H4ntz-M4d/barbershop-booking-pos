@@ -11,7 +11,7 @@ Inventaris ini mendaftar 63 operasi dalam 7 modul: 60 procedure tRPC dan 3 endpo
 - **Validasi:** setiap input divalidasi Zod dengan mode strict, sehingga field yang tidak dikenal ditolak, bukan dibuang diam-diam.
 - **Waktu:** input dan output memakai ISO 8601 dengan offset; tanggal kalender (misalnya pilihan hari booking) memakai `YYYY-MM-DD` dalam Asia/Jakarta (SCH-16).
 - **Uang:** Rupiah sebagai integer (PAY-02).
-- **Error:** `TRPCError` dengan kode standar (`BAD_REQUEST`, `UNAUTHORIZED`, `FORBIDDEN`, `NOT_FOUND`, `CONFLICT`, `TOO_MANY_REQUESTS`) ditambah `reason` domain yang stabil, misalnya `SLOT_UNAVAILABLE` atau `BOOKING_ALREADY_STARTED`.
+- **Error:** `TRPCError` dengan kode standar (`BAD_REQUEST`, `UNAUTHORIZED`, `FORBIDDEN`, `NOT_FOUND`, `CONFLICT`, `TOO_MANY_REQUESTS`) ditambah `reason` domain yang stabil, misalnya `SLOT_UNAVAILABLE` atau `BOOKING_ALREADY_STARTED`. Error tak terduga (`INTERNAL_SERVER_ERROR`) dan error protokol, misalnya procedure yang tidak ada, memakai `reason: null`; frontend menampilkan pesan umum, dan detail error tak terduga hanya dicatat di log server.
 - **Idempotensi:** mutation yang membuat booking atau menyentuh pembayaran menerima `idempotencyKey` (PAY-11).
 
 ### Level akses

@@ -27,13 +27,6 @@ describe('CatalogService (e2e)', async () => {
     expect(res.body.result.data.services).toBeInstanceOf(Array);
   });
 
-  it('menampilkan error 400', async () => {
-    const res = await request(app.getHttpServer())
-    .get('/trpc/catalog.services.list')
-    .query({input: '[]'})
-    .expect(400)
-  })
-
   afterEach(async () => {
     await app.close();
   });

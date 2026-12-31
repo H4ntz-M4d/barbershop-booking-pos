@@ -6,8 +6,10 @@
       "dependsOn": ["^build", "db:generate"],
       "outputs": ["dist/**", ".output/**", ".nuxt/**"]
     },
-    "typecheck": { "dependsOn": ["^typecheck", "db:generate"] },
-    "lint": { "dependsOn": ["db:generate"] },
-    "dev": { "dependsOn": ["db:generate"], "cache": false, "persistent": true }
+    "typecheck": { "dependsOn": ["^build", "db:generate"] },
+    "lint": { "dependsOn": ["db:generate", "^build"] },
+    "test": { "dependsOn": ["db:generate", "^build"] },
+    "test:e2e": { "dependsOn": ["db:generate", "^build"], "cache": false },
+    "dev": { "dependsOn": ["^build", "db:generate"], "cache": false, "persistent": true }
   }
 }

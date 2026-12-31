@@ -47,7 +47,8 @@ Jika implementasi menuntut perubahan desain, bahas dulu dengan Saya, lalu perbar
 
 - Fase 0 (Discovery & System Design) selesai.
 - Fase 1, Milestone 1.1 (monorepo, Nuxt 4, NestJS, TS strict) selesai.
-- **Berikutnya: Milestone 1.2** — PostgreSQL via Podman, Prisma (`prisma.config.ts`), konfigurasi environment (`.env.example` saja yang di-commit; repo public).
+- Fase 1, Milestone 1.2 (PostgreSQL 18.7 via Podman, Prisma 7, validasi environment, `GET /health`) selesai. Schema baru berisi `Service`; model lain menunggu Fase 3.
+- **Berikutnya: Fase 2** — Backend foundation.
 - Roadmap: Fase 2 Backend foundation → 3 Database engineering → 4 Frontend foundation → 5 Full-stack (API dibangun setelah kebutuhan UI jelas) → 6 Auth → 7 Advanced → 8 QA → 9 Production prep → 10 Deployment.
 
 ## Learn in public
